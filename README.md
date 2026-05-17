@@ -82,15 +82,15 @@ Com a conexão ativa, execute o arquivo `produto2_banco.sql` que irá:
 
 Texto: "Esse filme foi incrível, adorei cada cena!"
 Status HTTP: 200
-Sentimento detectado: Positivo 😄
+Sentimento detectado: Positivo 
 ---------------------------------------------------
 Texto: "O atendimento foi péssimo, nunca mais volto."
 Status HTTP: 200
-Sentimento detectado: Negativo 😞
+Sentimento detectado: Negativo 
 ---------------------------------------------------
 Texto: "O produto chegou dentro do prazo, dentro do esperado."
 Status HTTP: 200
-Sentimento detectado: Neutro 😐
+Sentimento detectado: Neutro 
 ---------------------------------------------------
 ```
 
